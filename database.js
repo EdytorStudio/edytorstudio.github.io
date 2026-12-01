@@ -86,7 +86,7 @@ window.PROJECTS = [
   {
     name: "DhizukuF",
     github: "https://github.com/AmakerGame/DhizukuF",
-    icon: "https://github.com/AmakerGame/DhizukuF/blob/main/app/src/main/res/drawable-xxhdpi/banner_dhizukuf_orig.png",
+    icon: "https://github.com/AmakerGame/DhizukuF/blob/main/.github/dhizukuf-social.png",
     description: {
       en: "Fork of Dhizuku with DISH integration and additional features.",
       uk: "Форк Dhizuku з інтеграцією DISH та додатковими функціями.",
