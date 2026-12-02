@@ -56,7 +56,7 @@ window.PROJECTS = [
   {
     name: "AndroidFS-F",
     github: "https://github.com/AmakerGame/AndroidFS-F",
-    icon: "https://github.com/AmakerGame/AndroidFS-F/blob/master/assets/icon.png",
+    icon: "https://raw.githubusercontent.com/AmakerGame/AndroidFS-F/master/assets/icon.png",
     description: {
       en: "Fork of AndroidFS for Windows: mounts an Android device over ADB as a drive in Explorer, letting you work with files without MTP. Alpha.",
       uk: "Форк AndroidFS для Windows: підключає Android-пристрій через ADB як диск у Провіднику, щоб працювати з файлами без MTP. Альфа.",
@@ -86,7 +86,7 @@ window.PROJECTS = [
   {
     name: "DhizukuF",
     github: "https://github.com/AmakerGame/DhizukuF",
-    icon: "https://github.com/AmakerGame/DhizukuF/blob/main/.github/dhizukuf-social.png",
+    icon: "https://raw.githubusercontent.com/AmakerGame/DhizukuF/main/.github/dhizukuf-social.png",
     description: {
       en: "Fork of Dhizuku with DISH integration and additional features.",
       uk: "Форк Dhizuku з інтеграцією DISH та додатковими функціями.",
@@ -118,14 +118,14 @@ window.PROJECTS = [
     github: "",
     icon: "",
     description: {
-      en: "Custom shell and launcher for TV boxes, focused on maximum stability and ease of use. Ukraine Region: a version for Ukrainian users and localization. General: a universal version for worldwide use.",
-      uk: "Кастомна оболонка та пусковик для TV-боксів із фокусом на максимальну стабільність і зручність. Ukraine Region: версія для українських користувачів з українською локалізацією. General: універсальна версія для світу.",
-      ru: "Кастомная оболочка и лаунчер для TV-боксов с упором на максимальную стабильность и удобство. Ukraine Region: версия для украинских пользователей с украинской локализацией. General: универсальная версия для всего мира.",
-      de: "Benutzerdefinierte Oberfläche und Launcher für TV-Boxen mit Fokus auf Stabilität und einfache Bedienung. Ukraine Region: eine Version für Nutzer in der Ukraine mit ukrainischer Lokalisierung. General: eine universelle Weltversion.",
-      es: "Interfaz y lanzador personalizados para TV boxes, centrados en la estabilidad y la facilidad de uso. Ukraine Region: versión para usuarios de Ucrania con localización ucraniana. General: versión universal para todo el mundo.",
-      pl: "Niestandardowa powłoka i launcher dla TV-boxów, nastawione na stabilność i wygodę. Ukraine Region: wersja dla użytkowników w Ukrainie z ukraińską lokalizacją. General: uniwersalna wersja dla całego świata."
+      en: "A custom shell and launcher for TV boxes, designed for stability and ease of use. Ukraine Region is localized for Ukrainian users. General is intended for worldwide use.",
+      uk: "Оболонка та засіб запуску для ТВ-приставок із фокусом на стабільність і зручність. Ukraine Region — версія з українською локалізацією. General — універсальна версія для користувачів з інших країн.",
+      ru: "Оболочка и средство запуска для ТВ-приставок с упором на стабильность и удобство. Ukraine Region — версия с украинской локализацией. General — универсальная версия для пользователей из других стран.",
+      de: "Eine benutzerdefinierte Oberfläche und ein Launcher für TV-Boxen mit Fokus auf Stabilität und einfache Bedienung. Ukraine Region bietet eine ukrainische Lokalisierung. General ist weltweit nutzbar.",
+      es: "Una interfaz personalizada y un lanzador para TV boxes, diseñados para ofrecer estabilidad y facilidad de uso. Ukraine Region incluye localización ucraniana. General está pensada para usuarios de todo el mundo.",
+      pl: "Niestandardowa powłoka i launcher dla TV-boxów, zaprojektowane z myślą o stabilności i łatwej obsłudze. Ukraine Region zawiera ukraińską lokalizację. General jest przeznaczona dla użytkowników z całego świata."
     },
     site: "https://edytorstudio.github.io/edui.html",
-    tags: ["edui", "android-tv", "tv-box", "launcher", "shell", "ua", "ukraine", "global", "оболонка", "пусковик"]
+    tags: ["edui", "android-tv", "tv-box", "launcher", "shell", "ua", "ukraine", "global", "оболонка", "засіб запуску"]
   }
 ];

@@ -17,6 +17,7 @@ main,footer{max-width:1040px;margin:0 auto;padding:0 20px}
 .bar{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:12px}
 h2{margin:0;font-size:1.4rem}
 #q{width:100%;padding:12px 14px;margin-bottom:20px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--text);font:inherit}
+.search-label{display:block;margin:0 0 6px;font-weight:600}
 #q:focus,.btn:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
 .card{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}

@@ -32,6 +32,7 @@
       <h2 data-i18n="projects"></h2>
       <span id="count" class="muted"></span>
     </div>
+    <label class="search-label" for="q" data-i18n="search"></label>
     <input id="q" type="search" data-i18n-ph="search" autocomplete="off">
     <div id="list" class="grid"></div>
     <p id="empty" class="muted" hidden data-i18n="empty"></p>
@@ -41,12 +42,13 @@
 <footer class="muted">Edytor Studio</footer>
 
 <div id="view" class="view" hidden>
-  <div class="sheet" role="dialog" aria-modal="true" aria-label="README">
+  <div class="sheet" role="dialog" aria-modal="true" aria-label="README" data-i18n-aria="readmeDialog">
     <button id="close" class="btn" type="button" data-i18n="close"></button>
-    <article id="doc" class="md"></article>
+    <article id="doc" class="md" aria-live="polite" aria-busy="false"></article>
   </div>
 </div>
 
+<script src="i18n.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

@@ -1,61 +1,10 @@
-(function () {
-  var L = {
-    en: { tagline: 'Edytor Studio develops apps and tools: programs for Android TV, utilities, emulators and more. Open source, clean interfaces, nothing extra.', missing: 'Missing a feature? We will add it.', projects: 'Projects', search: 'Search projects', site: 'Website', releases: 'Releases', close: 'Close', empty: 'Nothing found. Try another query.', loading: 'Loading...', fail: 'Could not load README.md. Open the repository: ', dberr: 'Could not load database.js. The file must be in the repository root and named exactly database.js.' },
-    uk: { tagline: 'Edytor Studio розробляє застосунки та інструменти: програми для Android TV, утиліти, емулятори та інше. Відкритий код, чисті інтерфейси, нічого зайвого.', missing: 'Якщо якоїсь функції не вистачає, ми її додамо.', projects: 'Проекти', search: 'Пошук проектів', site: 'Сайт', releases: 'Релізи', close: 'Закрити', empty: 'Нічого не знайдено. Спробуйте інший запит.', loading: 'Завантаження...', fail: 'Не вдалося завантажити README.md. Відкрийте репозиторій: ', dberr: 'Не вдалося завантажити database.js. Файл має лежати в корені репозиторію і називатися саме database.js.' },
-    ru: { tagline: 'Edytor Studio разрабатывает приложения и инструменты: программы для Android TV, утилиты, эмуляторы и другое. Открытый исходный код, чистые интерфейсы, ничего лишнего.', missing: 'Если какой-то функции не хватает, мы её добавим.', projects: 'Проекты', search: 'Поиск проектов', site: 'Сайт', releases: 'Релизы', close: 'Закрыть', empty: 'Ничего не найдено. Попробуйте другой запрос.', loading: 'Загрузка...', fail: 'Не удалось загрузить README.md. Откройте репозиторий: ', dberr: 'Не удалось загрузить database.js. Файл должен лежать в корне репозитория и называться именно database.js.' },
-    de: { tagline: 'Edytor Studio entwickelt Apps und Tools: Programme für Android TV, Dienstprogramme, Emulatoren und mehr. Open Source, klare Oberflächen, nichts Überflüssiges.', missing: 'Fehlt eine Funktion? Wir fügen sie hinzu.', projects: 'Projekte', search: 'Projekte suchen', site: 'Website', releases: 'Releases', close: 'Schließen', empty: 'Nichts gefunden. Versuche eine andere Suche.', loading: 'Wird geladen...', fail: 'README.md konnte nicht geladen werden. Repository öffnen: ', dberr: 'database.js konnte nicht geladen werden. Die Datei muss im Stammverzeichnis des Repositorys liegen und genau so heißen.' },
-    es: { tagline: 'Edytor Studio desarrolla aplicaciones y herramientas: programas para Android TV, utilidades, emuladores y más. Código abierto, interfaces limpias, nada de más.', missing: '¿Falta alguna función? La añadiremos.', projects: 'Proyectos', search: 'Buscar proyectos', site: 'Sitio web', releases: 'Versiones', close: 'Cerrar', empty: 'No se encontró nada. Prueba otra búsqueda.', loading: 'Cargando...', fail: 'No se pudo cargar README.md. Abre el repositorio: ', dberr: 'No se pudo cargar database.js. El archivo debe estar en la raíz del repositorio y llamarse exactamente database.js.' },
-    pl: { tagline: 'Edytor Studio tworzy aplikacje i narzędzia: programy na Android TV, narzędzia, emulatory i nie tylko. Otwarty kod, czyste interfejsy, nic zbędnego.', missing: 'Brakuje jakiejś funkcji? Dodamy ją.', projects: 'Projekty', search: 'Szukaj projektów', site: 'Strona', releases: 'Wydania', close: 'Zamknij', empty: 'Nic nie znaleziono. Spróbuj innego zapytania.', loading: 'Ładowanie...', fail: 'Nie udało się wczytać README.md. Otwórz repozytorium: ', dberr: 'Nie udało się wczytać database.js. Plik musi leżeć w katalogu głównym repozytorium i nazywać się dokładnie database.js.' }
-  };
-  var names = { en: 'English', uk: 'Українська', ru: 'Русский', de: 'Deutsch', es: 'Español', pl: 'Polski' };
-  var cur = 'en';
-
-  function detect() {
-    var s;
-    try { s = localStorage.getItem('lang'); } catch (e) {}
-    if (s && L[s]) return s;
-    var n = navigator.languages || [navigator.language || 'en'];
-    for (var i = 0; i < n.length; i++) {
-      var c = n[i].slice(0, 2).toLowerCase();
-      if (c === 'ua') c = 'uk';
-      if (L[c]) return c;
-    }
-    return 'en';
-  }
-
-  var I = window.I18N = {
-    names: names,
-    get lang() { return cur; },
-    t: function (k) { return (L[cur] && L[cur][k]) || L.en[k] || k; },
-    /* рядок або об'єкт {en, uk, ru, ...} -> текст поточною мовою */
-    loc: function (v) {
-      if (v && typeof v === 'object') return v[cur] || v.en || v.uk || v[Object.keys(v)[0]] || '';
-      return v || '';
-    },
-    all: function (v) { return v && typeof v === 'object' ? Object.keys(v).map(function (k) { return v[k]; }).join(' ') : (v || ''); },
-    apply: function () {
-      document.documentElement.lang = cur;
-      [].forEach.call(document.querySelectorAll('[data-i18n]'), function (e) { e.textContent = I.t(e.getAttribute('data-i18n')); });
-      [].forEach.call(document.querySelectorAll('[data-i18n-ph]'), function (e) { e.placeholder = I.t(e.getAttribute('data-i18n-ph')); });
-    },
-    set: function (l) {
-      if (!L[l]) return;
-      cur = l;
-      try { localStorage.setItem('lang', l); } catch (e) {}
-      I.apply();
-      if (I.onchange) I.onchange();
-    },
-    init: function () { cur = detect(); I.apply(); }
-  };
-})();
-
 function start() {
   var I = window.I18N;
   var dbError = !Array.isArray(window.PROJECTS);
   var data = dbError ? [] : window.PROJECTS;
   var $ = function (s) { return document.querySelector(s); };
   var list = $('#list'), q = $('#q'), count = $('#count'), empty = $('#empty');
-  var view = $('#view'), doc = $('#doc');
+  var view = $('#view'), doc = $('#doc'), returnFocus = null;
 
   function parseRepo(url) {
     var m = (url || '').match(/github\.com\/([^\/]+)\/([^\/#?]+)/);
@@ -128,8 +77,19 @@ function start() {
   var timer;
   q.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(render, 120); });
   document.addEventListener('keydown', function (e) {
+    if (!view.hidden) {
+      if (e.key === 'Escape') { e.preventDefault(); closeView(); return; }
+      if (e.key === 'Tab') {
+        var focusable = view.querySelectorAll('a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])');
+        if (!focusable.length) { e.preventDefault(); return; }
+        var first = focusable[0], last = focusable[focusable.length - 1];
+        if (!view.contains(document.activeElement)) { e.preventDefault(); first.focus(); }
+        else if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      }
+      return;
+    }
     if (e.key === '/' && document.activeElement !== q) { e.preventDefault(); q.focus(); }
-    if (e.key === 'Escape') closeView();
   });
 
   /* README (Markdown + базовий HTML з README) */
@@ -220,19 +180,33 @@ function start() {
 
   function openReadme(p, repo) {
     var base = 'https://raw.githubusercontent.com/' + repo.o + '/' + repo.r + '/HEAD/';
+    returnFocus = document.activeElement;
     doc.textContent = I.t('loading');
+    doc.setAttribute('aria-busy', 'true');
     view.hidden = false;
     document.body.classList.add('lock');
+    $('#close').focus();
     fetch(base + 'README.md')
       .then(function (r) { if (!r.ok) throw 0; return r.text(); })
-      .then(function (t) { doc.innerHTML = md(t, base, 'https://github.com/' + repo.o + '/' + repo.r); })
+      .then(function (t) {
+        doc.innerHTML = md(t, base, 'https://github.com/' + repo.o + '/' + repo.r);
+        doc.setAttribute('aria-busy', 'false');
+      })
       .catch(function () {
         doc.textContent = I.t('fail');
         doc.appendChild(link('GitHub', p.github));
+        doc.setAttribute('aria-busy', 'false');
       });
   }
 
-  function closeView() { view.hidden = true; document.body.classList.remove('lock'); }
+  function closeView() {
+    if (view.hidden) return;
+    view.hidden = true;
+    document.body.classList.remove('lock');
+    if (returnFocus && document.documentElement.contains(returnFocus)) returnFocus.focus();
+    else q.focus();
+    returnFocus = null;
+  }
   $('#close').onclick = closeView;
   view.addEventListener('click', function (e) { if (e.target === view) closeView(); });
 
