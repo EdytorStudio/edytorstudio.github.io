@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>X96 Max Plus Ultra — Edytor Studio</title>
+  <meta name="description" content="Armbian on X96 Max Plus Ultra (Amlogic S905X4)">
+  <link rel="icon" href="icon.png">
+  <link rel="canonical" href="https://edytorstudio.github.io/x96.html">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="lang"><select id="lang" aria-label="Language"></select></div>
+  <nav class="topnav" aria-label="Main navigation">
+    <a class="topnav-brand" href="index.html">Edytor Studio</a>
+    <a class="topnav-link" href="x96.html" aria-current="page">X96 Max Plus Ultra</a>
+  </nav>
+  <header class="hero">
+    <img class="device" src="https://x96mini.com/cdn/shop/files/X96_max_Ultra.jpg?v=1755915923&amp;width=533" alt="X96 Max Plus Ultra" onerror="this.style.display='none'">
+    <h1>X96 Max Plus Ultra</h1>
+    <p id="intro"></p>
+  </header>
+  <main class="device-page">
+    <div class="bar">
+      <h2>Armbian</h2>
+      <a class="btn main" href="https://github.com/ophub/amlogic-s9xxx-armbian" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <ul class="parts">
+      <li>
+        <div><h3>Audio</h3><p data-part="0"></p></div>
+        <a class="btn" href="https://github.com/AmakerGame/x96-max-plus-ultra-audio" target="_blank" rel="noopener">GitHub</a>
+      </li>
+      <li>
+        <div><h3>w1-aml</h3><p data-part="1"></p></div>
+        <a class="btn" href="https://github.com/AmakerGame/w1-aml-6.18" target="_blank" rel="noopener">GitHub</a>
+      </li>
+      <li>
+        <div><h3>aml_bt</h3><p data-part="2"></p></div>
+        <a class="btn" href="https://github.com/AmakerGame/aml_bt" target="_blank" rel="noopener">GitHub</a>
+      </li>
+      <li>
+        <div><h3>IR</h3><p data-part="3"></p></div>
+        <a class="btn" href="https://github.com/AmakerGame/x96-ir" target="_blank" rel="noopener">GitHub</a>
+      </li>
+    </ul>
+  </main>
+  <footer class="muted">Edytor Studio</footer>
+  <script src="i18n.js"></script>
+  <script>
+    (function () {
+      var I = window.I18N;
+      var intro = {"en": "The box runs Armbian from the amlogic-s9xxx-armbian project. Hardware support is collected in the four repositories below.", "uk": "Приставка працює під Armbian із проєкту amlogic-s9xxx-armbian. Підтримку її обладнання зібрано в чотирьох репозиторіях нижче.", "ru": "Приставка работает под Armbian из проекта amlogic-s9xxx-armbian. Поддержка её оборудования собрана в четырёх репозиториях ниже.", "de": "Die Box läuft mit Armbian aus dem Projekt amlogic-s9xxx-armbian. Die Hardwareunterstützung liegt in den vier Repositorys unten.", "es": "El dispositivo funciona con Armbian del proyecto amlogic-s9xxx-armbian. El soporte de hardware está en los cuatro repositorios siguientes.", "pl": "Urządzenie działa pod Armbianem z projektu amlogic-s9xxx-armbian. Obsługa sprzętu znajduje się w czterech repozytoriach poniżej."};
+      var parts = [{"en": "Device tree, S4 audio driver fixes and a mixer script. The sound card registers and playback runs without errors, but audible output on Line-out and HDMI is not yet confirmed. Tested on kernel 6.18.64.", "uk": "Дерево пристроїв, виправлення аудіодрайвера S4 та скрипт мікшера. Звукова карта визначається, відтворення проходить без помилок, але звук на Line-out та HDMI ще не підтверджено на слух. Перевірено на ядрі 6.18.64.", "ru": "Дерево устройств, исправления аудиодрайвера S4 и скрипт микшера. Звуковая карта определяется, воспроизведение проходит без ошибок, но звук на Line-out и HDMI ещё не подтверждён на слух. Проверено на ядре 6.18.64.", "de": "Device Tree, Korrekturen am S4-Audiotreiber und ein Mixer-Skript. Die Soundkarte wird erkannt und die Wiedergabe läuft fehlerfrei, hörbarer Ton an Line-out und HDMI ist aber noch nicht bestätigt. Getestet mit Kernel 6.18.64.", "es": "Árbol de dispositivos, correcciones del controlador de audio S4 y un script de mezclador. La tarjeta de sonido se registra y la reproducción no da errores, pero aún no se ha confirmado que se oiga por Line-out ni HDMI. Probado con el kernel 6.18.64.", "pl": "Drzewo urządzeń, poprawki sterownika audio S4 i skrypt miksera. Karta dźwiękowa jest wykrywana, a odtwarzanie działa bez błędów, ale dźwięk na Line-out i HDMI nie został jeszcze potwierdzony. Testowane na jądrze 6.18.64."}, {"en": "Amlogic W1 Wi-Fi driver ported to Linux 6.18. Tested on kernel 6.18.59.", "uk": "Wi-Fi-драйвер Amlogic W1, портований на Linux 6.18. Перевірено на ядрі 6.18.59.", "ru": "Wi-Fi-драйвер Amlogic W1, портированный на Linux 6.18. Проверено на ядре 6.18.59.", "de": "WLAN-Treiber für Amlogic W1, portiert auf Linux 6.18. Getestet mit Kernel 6.18.59.", "es": "Controlador Wi-Fi Amlogic W1 portado a Linux 6.18. Probado con el kernel 6.18.59.", "pl": "Sterownik Wi-Fi Amlogic W1 przeniesiony na Linuksa 6.18. Testowany na jądrze 6.18.59."}, {"en": "Amlogic Bluetooth drivers, firmware and the aml_hciattach tool that brings up hci0. Tested on kernel 6.18.59.", "uk": "Bluetooth-драйвери Amlogic, прошивки та утиліта aml_hciattach, що піднімає hci0. Перевірено на ядрі 6.18.59.", "ru": "Bluetooth-драйверы Amlogic, прошивки и утилита aml_hciattach, поднимающая hci0. Проверено на ядре 6.18.59.", "de": "Bluetooth-Treiber und Firmware von Amlogic sowie das Tool aml_hciattach, das hci0 startet. Getestet mit Kernel 6.18.59.", "es": "Controladores Bluetooth de Amlogic, firmware y la herramienta aml_hciattach, que activa hci0. Probado con el kernel 6.18.59.", "pl": "Sterowniki Bluetooth Amlogic, firmware i narzędzie aml_hciattach uruchamiające hci0. Testowane na jądrze 6.18.59."}, {"en": "Infrared receiver and transmitter: the bundled remote works over the NEC protocol. Tested on kernel 6.18.59.", "uk": "Інфрачервоний приймач і передавач: комплектний пульт працює за протоколом NEC. Перевірено на ядрі 6.18.59.", "ru": "Инфракрасный приёмник и передатчик: комплектный пульт работает по протоколу NEC. Проверено на ядре 6.18.59.", "de": "Infrarot-Empfänger und -Sender: Die mitgelieferte Fernbedienung funktioniert über das NEC-Protokoll. Getestet mit Kernel 6.18.59.", "es": "Receptor y transmisor de infrarrojos: el mando incluido funciona con el protocolo NEC. Probado con el kernel 6.18.59.", "pl": "Odbiornik i nadajnik podczerwieni: dołączony pilot działa w protokole NEC. Testowany na jądrze 6.18.59."}];
+      var sel = document.getElementById('lang');
+      Object.keys(I.names).forEach(function (k) { sel.add(new Option(I.names[k], k)); });
+      function render() {
+        document.getElementById('intro').textContent = I.loc(intro);
+        [].forEach.call(document.querySelectorAll('[data-part]'), function (e) {
+          e.textContent = I.loc(parts[e.getAttribute('data-part')]);
+        });
+      }
+      I.onchange = render;
+      I.init();
+      sel.value = I.lang;
+      sel.onchange = function () { I.set(sel.value); };
+      render();
+    })();
+  </script>
+</body>
+</html>

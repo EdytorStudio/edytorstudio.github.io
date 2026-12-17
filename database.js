@@ -114,18 +114,30 @@ window.PROJECTS = [
     tags: ["windows", "desktop-pet", "parrot", "lifre", "wpf", "csharp", "папуга", "попугай"]
   },
   {
-    name: "EdUI",
-    github: "",
-    icon: "",
-    description: {
-      en: "A custom shell and launcher for TV boxes, designed for stability and ease of use. Ukraine Region is localized for Ukrainian users. General is intended for worldwide use.",
-      uk: "Оболонка та засіб запуску для ТВ-приставок із фокусом на стабільність і зручність. Ukraine Region — версія з українською локалізацією. General — універсальна версія для користувачів з інших країн.",
-      ru: "Оболочка и средство запуска для ТВ-приставок с упором на стабильность и удобство. Ukraine Region — версия с украинской локализацией. General — универсальная версия для пользователей из других стран.",
-      de: "Eine benutzerdefinierte Oberfläche und ein Launcher für TV-Boxen mit Fokus auf Stabilität und einfache Bedienung. Ukraine Region bietet eine ukrainische Lokalisierung. General ist weltweit nutzbar.",
-      es: "Una interfaz personalizada y un lanzador para TV boxes, diseñados para ofrecer estabilidad y facilidad de uso. Ukraine Region incluye localización ucraniana. General está pensada para usuarios de todo el mundo.",
-      pl: "Niestandardowa powłoka i launcher dla TV-boxów, zaprojektowane z myślą o stabilności i łatwej obsłudze. Ukraine Region zawiera ukraińską lokalizację. General jest przeznaczona dla użytkowników z całego świata."
+    "name": "X96 Max Plus Ultra",
+    "github": "",
+    "icon": "https://x96mini.com/cdn/shop/files/X96_max_Ultra.jpg?v=1755915923&width=533",
+    "description": {
+      "en": "Armbian on the X96 Max Plus Ultra TV box (Amlogic S905X4): audio, Wi-Fi, Bluetooth and the infrared remote.",
+      "uk": "Armbian на ТВ-приставці X96 Max Plus Ultra (Amlogic S905X4): звук, Wi-Fi, Bluetooth та інфрачервоний пульт.",
+      "ru": "Armbian на ТВ-приставке X96 Max Plus Ultra (Amlogic S905X4): звук, Wi-Fi, Bluetooth и инфракрасный пульт.",
+      "de": "Armbian auf der TV-Box X96 Max Plus Ultra (Amlogic S905X4): Audio, WLAN, Bluetooth und Infrarot-Fernbedienung.",
+      "es": "Armbian en el TV box X96 Max Plus Ultra (Amlogic S905X4): audio, Wi-Fi, Bluetooth y mando por infrarrojos.",
+      "pl": "Armbian na TV-boxie X96 Max Plus Ultra (Amlogic S905X4): dźwięk, Wi-Fi, Bluetooth i pilot na podczerwień."
     },
-    site: "https://edytorstudio.github.io/edui.html",
-    tags: ["edui", "android-tv", "tv-box", "launcher", "shell", "ua", "ukraine", "global", "оболонка", "засіб запуску"]
+    "site": "x96.html",
+    "tags": [
+      "x96",
+      "x96-max-plus-ultra",
+      "armbian",
+      "linux",
+      "amlogic",
+      "s905x4",
+      "tv-box",
+      "audio",
+      "wifi",
+      "bluetooth",
+      "ir"
+    ]
   }
 ];
